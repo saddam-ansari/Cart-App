@@ -7,6 +7,7 @@ const Header = () => {
 
   const {cartItems} = useSelector(state=>state.cart);
 
+  console.log(cartItems);
   return (
     <nav>
       <h2>Logo Here</h2>
