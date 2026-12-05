@@ -34,7 +34,7 @@ jobs:
 
       # Step 4: Run tests (if configured)
       - name: Run tests
-        run: npm test --if-present
+        run: npm test -- --watchAll=false --passWithNoTests
 
       # Step 5: Check code quality (if configured)
       - name: Check code quality
